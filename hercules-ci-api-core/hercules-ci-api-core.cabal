@@ -45,7 +45,6 @@ library
     , http-media
     , lens
     , katip >= 0.7.0.0
-    , memory
     , lifted-base
     , monad-control
     , openapi3
