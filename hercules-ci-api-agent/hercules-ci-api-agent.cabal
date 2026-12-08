@@ -108,7 +108,6 @@ library
     , http-media
     , lens
     , lens-aeson
-    , memory
     , servant                 >=0.14.1
     , servant-auth
     , string-conv
@@ -170,7 +169,6 @@ test-suite hercules-ci-api-agent-unit-tests
     , http-api-data
     , http-media
     , lens
-    , memory
     , network-uri
     , profunctors
     , QuickCheck
